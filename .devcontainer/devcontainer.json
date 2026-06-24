@@ -1,0 +1,5 @@
+{
+  "name": "My Codespace",
+  "postCreateCommand": "curl -fsSL https://claude.ai/install.sh | bash && source ~/.bashrc",
+  "features": {}
+}
